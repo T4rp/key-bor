@@ -3865,12 +3865,6 @@
 		(uuid "01f063fc-dab4-4f24-b84c-dc5eeefe1e8e")
 	)
 	(junction
-		(at 243.84 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0223bd34-2d7c-4f64-8c4c-eda9f8bd1580")
-	)
-	(junction
 		(at 167.64 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3949,18 +3943,6 @@
 		(uuid "1a5e2797-2b64-4459-9561-99c0e06d0afe")
 	)
 	(junction
-		(at 256.54 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1aec5146-a606-40a7-8261-05bf672208b9")
-	)
-	(junction
-		(at 243.84 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "24d4a1ff-307a-496e-9a04-cb75f3a58bec")
-	)
-	(junction
 		(at 156.21 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4015,12 +3997,6 @@
 		(uuid "42875c4b-d84d-4603-bb97-57ac01c2960b")
 	)
 	(junction
-		(at 245.11 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "46012523-ad07-4d13-96a6-836d1a6d5420")
-	)
-	(junction
 		(at 218.44 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4031,12 +4007,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a998ac8-b979-439d-a8f8-1eaaaeb85ae9")
-	)
-	(junction
-		(at 245.11 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "50eefdf8-9af4-4ea2-868d-0894b1fc8612")
 	)
 	(junction
 		(at 180.34 73.66)
@@ -4055,12 +4025,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "52f0700f-b61f-48be-b60d-dcaf8de03b95")
-	)
-	(junction
-		(at 243.84 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "53c3e76c-026d-4d0f-b3c9-03556fc52119")
 	)
 	(junction
 		(at 118.11 26.67)
@@ -4165,22 +4129,10 @@
 		(uuid "6f20a04b-440b-4e50-89a0-ffbd791997ce")
 	)
 	(junction
-		(at 243.84 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6f5ba221-f4e7-4301-993f-21b3f2fc0513")
-	)
-	(junction
 		(at 34.29 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "724bcea3-5194-47cd-a0a6-9403e05a541f")
-	)
-	(junction
-		(at 256.54 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77ce522a-6add-4d9e-b380-75ca43eab9ed")
 	)
 	(junction
 		(at 205.74 46.99)
@@ -4199,12 +4151,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7f68355c-5d7c-494d-8077-3ef244da5efe")
-	)
-	(junction
-		(at 257.81 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "81c8b4bd-e057-4710-b7bf-3fff0a105253")
 	)
 	(junction
 		(at 116.84 34.29)
@@ -4247,12 +4193,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a3cefb3-fa18-4c4c-947c-9c7b0a9fa202")
-	)
-	(junction
-		(at 257.81 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8b207975-afd3-47ea-8455-b9f13a7bc76b")
 	)
 	(junction
 		(at 168.91 64.77)
@@ -4339,12 +4279,6 @@
 		(uuid "a8a76540-ceff-4047-ae27-8d6f7f669391")
 	)
 	(junction
-		(at 256.54 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a98b1293-12cd-4fbc-9f24-659fa33b4850")
-	)
-	(junction
 		(at 143.51 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4361,12 +4295,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b224946a-ac27-4ea7-8986-4cab652fa30d")
-	)
-	(junction
-		(at 245.11 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b3ef9eb4-9165-4f89-bd63-9a679ae7e4d5")
 	)
 	(junction
 		(at 167.64 152.4)
@@ -4393,12 +4321,6 @@
 		(uuid "bde574fa-787f-4516-b5fb-8c9a6286e8e5")
 	)
 	(junction
-		(at 257.81 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "be26c24c-aa63-4f07-95f7-f6d2d9265c07")
-	)
-	(junction
 		(at 130.81 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4409,12 +4331,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c38fa73e-dfc4-4923-8677-1cc2ded3614e")
-	)
-	(junction
-		(at 256.54 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c3ea2d18-504d-4507-9674-15f7113e04e2")
 	)
 	(junction
 		(at 129.54 46.99)
@@ -4501,12 +4417,6 @@
 		(uuid "dab8fa30-9a35-4331-ae84-1db2df2b159b")
 	)
 	(junction
-		(at 257.81 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dd466430-6736-4713-a309-fcb07af459d0")
-	)
-	(junction
 		(at 142.24 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4517,12 +4427,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e22fdb00-74ed-4d85-b341-4adea1b3bfc3")
-	)
-	(junction
-		(at 245.11 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e5113741-be9c-425e-9ac3-c2af39a66899")
 	)
 	(junction
 		(at 207.01 26.67)
@@ -4621,12 +4525,20 @@
 		(uuid "88a6ea66-3a06-48d5-9bce-610dc2879451")
 	)
 	(no_connect
+		(at 49.53 133.35)
+		(uuid "9a1bff0b-e64e-4f0a-903e-cdd3ef6e82e6")
+	)
+	(no_connect
 		(at 49.53 128.27)
 		(uuid "9f671bf4-085b-433c-af2c-f4e3e2ec2612")
 	)
 	(no_connect
 		(at 49.53 148.59)
 		(uuid "af20c03e-926d-4810-be6a-d16ba34eb920")
+	)
+	(no_connect
+		(at 49.53 156.21)
+		(uuid "ba82b183-3386-47fe-964b-68527841d2f5")
 	)
 	(no_connect
 		(at 49.53 140.97)
@@ -4750,26 +4662,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 20.32) (xy 243.84 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03d05c17-621f-42d7-9b23-683eda426930")
-	)
-	(wire
-		(pts
-			(xy 245.11 52.07) (xy 245.11 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "043635c4-97af-4b1c-bdb6-f1c288235e92")
-	)
-	(wire
-		(pts
 			(xy 204.47 46.99) (xy 203.2 46.99)
 		)
 		(stroke
@@ -4787,16 +4679,6 @@
 			(type default)
 		)
 		(uuid "069945c1-d291-4f04-b871-27eebba0e740")
-	)
-	(wire
-		(pts
-			(xy 243.84 46.99) (xy 243.84 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "075f4718-678b-4190-9b8d-ebac3bc3ec90")
 	)
 	(wire
 		(pts
@@ -4840,16 +4722,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 20.32) (xy 256.54 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0af6e564-c8fb-410f-93c2-d098e48a45bb")
-	)
-	(wire
-		(pts
 			(xy 166.37 46.99) (xy 165.1 46.99)
 		)
 		(stroke
@@ -4880,16 +4752,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 58.42) (xy 267.97 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bfcaa78-0b8a-448d-bde9-ed7ea99bac4a")
-	)
-	(wire
-		(pts
 			(xy 166.37 73.66) (xy 165.1 73.66)
 		)
 		(stroke
@@ -4897,16 +4759,6 @@
 			(type default)
 		)
 		(uuid "0bfcfafb-0305-4511-8600-ef78bf4c6379")
-	)
-	(wire
-		(pts
-			(xy 255.27 46.99) (xy 254 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0cc70359-9d97-4787-87cd-4583687503e7")
 	)
 	(wire
 		(pts
@@ -4957,16 +4809,6 @@
 			(type default)
 		)
 		(uuid "0eaad1bb-f5ec-4baa-a378-23b5e4fa42cc")
-	)
-	(wire
-		(pts
-			(xy 255.27 73.66) (xy 254 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ef7d0ef-8181-46d8-83e6-3c5b5e14a0ea")
 	)
 	(wire
 		(pts
@@ -5070,26 +4912,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 34.29) (xy 266.7 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e1804cb-7557-4dbf-868a-1151d1df38c4")
-	)
-	(wire
-		(pts
-			(xy 257.81 64.77) (xy 275.59 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e8fe5f4-902f-477e-b2fd-317b68f177c3")
-	)
-	(wire
-		(pts
 			(xy 44.45 163.83) (xy 49.53 163.83)
 		)
 		(stroke
@@ -5137,16 +4959,6 @@
 			(type default)
 		)
 		(uuid "20b9e2f0-7333-4f4e-adfc-8e98eaa49f3d")
-	)
-	(wire
-		(pts
-			(xy 256.54 46.99) (xy 256.54 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20c92a47-46a1-41f5-9e99-ee64a438a548")
 	)
 	(wire
 		(pts
@@ -5300,16 +5112,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 60.96) (xy 259.08 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e493ae2-c901-47f5-bcfa-43958242b087")
-	)
-	(wire
-		(pts
 			(xy 166.37 71.12) (xy 166.37 73.66)
 		)
 		(stroke
@@ -5317,16 +5119,6 @@
 			(type default)
 		)
 		(uuid "2e628864-2252-4f57-bdbd-92e0afdcc488")
-	)
-	(wire
-		(pts
-			(xy 257.81 52.07) (xy 275.59 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e68a232-9d82-4332-8c97-786a0a67ea5e")
 	)
 	(wire
 		(pts
@@ -5357,16 +5149,6 @@
 			(type default)
 		)
 		(uuid "30ffce60-6844-4017-b68f-18029d63283f")
-	)
-	(wire
-		(pts
-			(xy 243.84 46.99) (xy 246.38 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "316166f5-ca8b-43dd-a788-922aef1d179d")
 	)
 	(wire
 		(pts
@@ -5440,16 +5222,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 34.29) (xy 256.54 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36c77783-23a2-47b1-b226-8b293d556755")
-	)
-	(wire
-		(pts
 			(xy 116.84 34.29) (xy 119.38 34.29)
 		)
 		(stroke
@@ -5507,16 +5279,6 @@
 			(type default)
 		)
 		(uuid "39d42828-6932-4266-aa20-507ce60a6f21")
-	)
-	(wire
-		(pts
-			(xy 45.72 133.35) (xy 49.53 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b35a3ac-1718-4e1c-8617-127d5cb7115d")
 	)
 	(wire
 		(pts
@@ -5640,16 +5402,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 39.37) (xy 257.81 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45be248c-0ef9-4243-8f04-798ac79588ba")
-	)
-	(wire
-		(pts
 			(xy 204.47 71.12) (xy 204.47 73.66)
 		)
 		(stroke
@@ -5687,16 +5439,6 @@
 			(type default)
 		)
 		(uuid "488ad02f-3609-4020-947a-3640be9cbe95")
-	)
-	(wire
-		(pts
-			(xy 267.97 71.12) (xy 267.97 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48ea3b04-42ac-4fd4-83bb-413260c8f102")
 	)
 	(wire
 		(pts
@@ -5770,16 +5512,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 73.66) (xy 266.7 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d4d0f07-f81e-43d9-a56f-e3b42ccb4f7f")
-	)
-	(wire
-		(pts
 			(xy 167.64 142.24) (xy 167.64 143.51)
 		)
 		(stroke
@@ -5827,16 +5559,6 @@
 			(type default)
 		)
 		(uuid "4e801f3c-1f77-4d13-ada0-595aa5f97f45")
-	)
-	(wire
-		(pts
-			(xy 232.41 39.37) (xy 245.11 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ebd9deb-eb36-4887-ad0d-b8212d6107ad")
 	)
 	(wire
 		(pts
@@ -6080,16 +5802,6 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 39.37) (xy 257.81 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6204ae57-4a7c-4791-9bc5-8dfc6ede4f98")
-	)
-	(wire
-		(pts
 			(xy 142.24 34.29) (xy 142.24 46.99)
 		)
 		(stroke
@@ -6117,16 +5829,6 @@
 			(type default)
 		)
 		(uuid "6383e366-47d6-44e6-bd66-d5ba88c51bed")
-	)
-	(wire
-		(pts
-			(xy 255.27 34.29) (xy 254 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63c17abe-c95a-446f-856c-268075045995")
 	)
 	(wire
 		(pts
@@ -6230,7 +5932,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 39.37) (xy 275.59 39.37)
+			(xy 232.41 39.37) (xy 246.38 39.37)
 		)
 		(stroke
 			(width 0)
@@ -6380,16 +6082,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 31.75) (xy 255.27 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "725b9fe1-e1bc-4fa7-80fd-6c512e9a9ffe")
-	)
-	(wire
-		(pts
 			(xy 143.51 64.77) (xy 156.21 64.77)
 		)
 		(stroke
@@ -6417,16 +6109,6 @@
 			(type default)
 		)
 		(uuid "75b2e371-1d21-4ebb-a68c-abc85b0a1f34")
-	)
-	(wire
-		(pts
-			(xy 267.97 46.99) (xy 266.7 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "763e6297-8c87-47ca-88c9-ddc3d282dd8b")
 	)
 	(wire
 		(pts
@@ -6710,16 +6392,6 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 34.29) (xy 256.54 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "876cb845-cdfe-4724-9758-43e44a9af880")
-	)
-	(wire
-		(pts
 			(xy 205.74 34.29) (xy 205.74 46.99)
 		)
 		(stroke
@@ -6840,16 +6512,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 60.96) (xy 266.7 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ef19d50-147b-4583-8a17-6af0cd5513ed")
-	)
-	(wire
-		(pts
 			(xy 231.14 73.66) (xy 233.68 73.66)
 		)
 		(stroke
@@ -6910,26 +6572,6 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 64.77) (xy 257.81 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9348dc0f-1850-466c-aa52-137ae615e27b")
-	)
-	(wire
-		(pts
-			(xy 243.84 73.66) (xy 246.38 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93da4455-2d9a-4fa9-94c4-71804f66ef7d")
-	)
-	(wire
-		(pts
 			(xy 177.8 152.4) (xy 186.69 152.4)
 		)
 		(stroke
@@ -6937,26 +6579,6 @@
 			(type default)
 		)
 		(uuid "94661805-f78d-4290-bd41-9c480a2de4cb")
-	)
-	(wire
-		(pts
-			(xy 255.27 44.45) (xy 255.27 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96f41efd-6aaf-4c83-910d-0d11ed367bfb")
-	)
-	(wire
-		(pts
-			(xy 232.41 26.67) (xy 245.11 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97d526d9-3a2b-481e-9bfd-ccf4c60b457a")
 	)
 	(wire
 		(pts
@@ -6980,16 +6602,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 44.45) (xy 267.97 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99faf44f-4225-4f0d-8ffc-6236aa23bf2d")
-	)
-	(wire
-		(pts
 			(xy 168.91 39.37) (xy 181.61 39.37)
 		)
 		(stroke
@@ -7007,16 +6619,6 @@
 			(type default)
 		)
 		(uuid "9a592027-9ca6-4dad-9d92-85da5503286d")
-	)
-	(wire
-		(pts
-			(xy 245.11 26.67) (xy 257.81 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a7ae4db-a0ff-4b78-886a-d8548d948984")
 	)
 	(wire
 		(pts
@@ -7050,16 +6652,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 31.75) (xy 267.97 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9beb5d87-738f-49e3-a14a-894b9612d59b")
-	)
-	(wire
-		(pts
 			(xy 85.09 118.11) (xy 88.9 118.11)
 		)
 		(stroke
@@ -7067,16 +6659,6 @@
 			(type default)
 		)
 		(uuid "9c99742f-1ad5-4551-b065-d88e8a54085c")
-	)
-	(wire
-		(pts
-			(xy 245.11 64.77) (xy 245.11 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c9c0d76-87e7-45a3-8a05-55c8ee13e202")
 	)
 	(wire
 		(pts
@@ -7310,16 +6892,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 64.77) (xy 245.11 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aadcdc84-4ffc-4db9-ac82-e39cddb1c081")
-	)
-	(wire
-		(pts
 			(xy 85.09 133.35) (xy 88.9 133.35)
 		)
 		(stroke
@@ -7400,16 +6972,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 34.29) (xy 246.38 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0a0bca8-48ba-4b81-af1e-2edf8ab43cc4")
-	)
-	(wire
-		(pts
 			(xy 219.71 64.77) (xy 219.71 71.12)
 		)
 		(stroke
@@ -7460,16 +7022,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 71.12) (xy 255.27 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4634b18-49d6-4a89-8ff3-8d9abd6ada5d")
-	)
-	(wire
-		(pts
 			(xy 204.47 34.29) (xy 203.2 34.29)
 		)
 		(stroke
@@ -7490,16 +7042,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 52.07) (xy 257.81 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b653a49c-fff0-4c66-85a4-f71534ac4d3f")
-	)
-	(wire
-		(pts
 			(xy 110.49 39.37) (xy 118.11 39.37)
 		)
 		(stroke
@@ -7517,16 +7059,6 @@
 			(type default)
 		)
 		(uuid "b67185ac-46e0-4b93-8a0a-f78668f907af")
-	)
-	(wire
-		(pts
-			(xy 255.27 58.42) (xy 255.27 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b671c7d7-6e70-4a91-9125-5ac4db04b60c")
 	)
 	(wire
 		(pts
@@ -7630,16 +7162,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 60.96) (xy 254 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bcc6a341-0df4-42cb-9a5d-52a8b4942717")
-	)
-	(wire
-		(pts
 			(xy 154.94 46.99) (xy 157.48 46.99)
 		)
 		(stroke
@@ -7697,16 +7219,6 @@
 			(type default)
 		)
 		(uuid "c2581be1-6e18-4368-874b-078b0b54ff2a")
-	)
-	(wire
-		(pts
-			(xy 256.54 46.99) (xy 259.08 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3257949-9d13-4322-bf67-a194d19779ef")
 	)
 	(wire
 		(pts
@@ -7780,7 +7292,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 26.67) (xy 275.59 26.67)
+			(xy 232.41 26.67) (xy 246.38 26.67)
 		)
 		(stroke
 			(width 0)
@@ -7807,16 +7319,6 @@
 			(type default)
 		)
 		(uuid "ca34294a-20e5-41f9-a1ad-eea161a3f0f3")
-	)
-	(wire
-		(pts
-			(xy 256.54 73.66) (xy 259.08 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca80b9ef-d989-4b45-9e27-ce5b8bb57697")
 	)
 	(wire
 		(pts
@@ -7957,26 +7459,6 @@
 			(type default)
 		)
 		(uuid "d27340a7-a86d-4daf-99ea-d6c180198a8b")
-	)
-	(wire
-		(pts
-			(xy 245.11 39.37) (xy 245.11 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d290e280-7c93-4503-afde-3e48bbd111ca")
-	)
-	(wire
-		(pts
-			(xy 44.45 156.21) (xy 49.53 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2da5e59-dfbd-4e2f-b097-719bfc683264")
 	)
 	(wire
 		(pts
@@ -8330,26 +7812,6 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 52.07) (xy 257.81 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec19a2b7-0c9e-431c-a061-1f35b4bb98ea")
-	)
-	(wire
-		(pts
-			(xy 243.84 60.96) (xy 246.38 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed22c2f9-ffc0-44d5-9336-a2b981eecb4c")
-	)
-	(wire
-		(pts
 			(xy 45.72 153.67) (xy 49.53 153.67)
 		)
 		(stroke
@@ -8370,16 +7832,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 34.29) (xy 243.84 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef28c696-1ce1-4cf6-a316-edaeea0b9065")
-	)
-	(wire
-		(pts
 			(xy 217.17 60.96) (xy 215.9 60.96)
 		)
 		(stroke
@@ -8390,7 +7842,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 64.77) (xy 257.81 64.77)
+			(xy 232.41 64.77) (xy 246.38 64.77)
 		)
 		(stroke
 			(width 0)
@@ -8407,16 +7859,6 @@
 			(type default)
 		)
 		(uuid "f0346257-369d-4dd8-955d-b19e6a2c7f98")
-	)
-	(wire
-		(pts
-			(xy 257.81 26.67) (xy 257.81 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1b356dc-e67c-4e29-bc3a-caebe5263842")
 	)
 	(wire
 		(pts
@@ -8530,16 +7972,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 26.67) (xy 245.11 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa3d45e5-b5d0-453a-89e9-cd449c9f06f1")
-	)
-	(wire
-		(pts
 			(xy 138.43 107.95) (xy 138.43 110.49)
 		)
 		(stroke
@@ -8560,7 +7992,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 52.07) (xy 245.11 52.07)
+			(xy 232.41 52.07) (xy 246.38 52.07)
 		)
 		(stroke
 			(width 0)
@@ -8688,16 +8120,6 @@
 		)
 		(uuid "3eb30f81-3d7e-4846-8055-6c272b84a645")
 	)
-	(label "COL11"
-		(at 256.54 20.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "40866376-6b82-4e26-9234-a4b30cadf000")
-	)
 	(label "LED1"
 		(at 161.29 97.79 0)
 		(effects
@@ -8808,16 +8230,6 @@
 		)
 		(uuid "6637f6d5-11d5-466a-b434-f8b66c26d080")
 	)
-	(label "COL11"
-		(at 45.72 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "66bedece-ced2-46ba-9c89-af9e6f44c0c4")
-	)
 	(label "COL6"
 		(at 193.04 20.32 0)
 		(effects
@@ -8847,16 +8259,6 @@
 			(justify left bottom)
 		)
 		(uuid "7f26c7b6-49e9-4c29-a5cd-34ca89beb5b4")
-	)
-	(label "COL10"
-		(at 243.84 20.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "804b988f-c587-413e-932c-d77a129aacb2")
 	)
 	(label "USB_DM"
 		(at 88.9 133.35 0)
@@ -8897,16 +8299,6 @@
 			(justify left bottom)
 		)
 		(uuid "8c63288e-b2d8-410f-875e-032cda466593")
-	)
-	(label "COL10"
-		(at 44.45 156.21 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8d248d64-6e4e-498c-a59a-d76d34ffbe90")
 	)
 	(label "COL7"
 		(at 205.74 20.32 0)
@@ -9233,108 +8625,6 @@
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
 					(reference "SW29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 250.19 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "05fcbe3a-1424-4e1d-8698-7dab99832716")
-		(property "Reference" "D35"
-			(at 250.19 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D"
-			(at 250.19 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 250.19 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 250.19 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 250.19 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 250.19 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7ac98be2-569d-45e7-b4d5-e4080c302ed9")
-		)
-		(pin "1"
-			(uuid "c00084d6-a991-43eb-be13-d8311e44e455")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "D35")
 					(unit 1)
 				)
 			)
@@ -11157,108 +10447,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 262.89 34.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "34a73563-b465-49f3-a6fc-b8850cf8c8b6")
-		(property "Reference" "D12"
-			(at 262.89 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D"
-			(at 262.89 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 262.89 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 262.89 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 262.89 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 262.89 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b2c8934d-2d99-4e98-979c-3c3568e6bd48")
-		)
-		(pin "1"
-			(uuid "0eb07636-280e-45ea-b598-49a7c8999d6e")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "D12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 224.79 58.42 0)
 		(unit 1)
@@ -11435,86 +10623,6 @@
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
 					(reference "D10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 262.89 31.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "38cfb9ff-975f-4ebb-b189-15330fc2f166")
-		(property "Reference" "SW12"
-			(at 262.89 24.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 262.89 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 262.89 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 262.89 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c08202a2-e1a1-4e3f-82d2-f75d1e083486")
-		)
-		(pin "2"
-			(uuid "6b8832d7-e776-40f1-9123-d389e994c0cd")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "SW12")
 					(unit 1)
 				)
 			)
@@ -14486,86 +13594,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 250.19 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "66df2104-a412-4450-abd7-0fed4aa9c6e4")
-		(property "Reference" "SW47"
-			(at 250.19 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 250.19 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 250.19 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 250.19 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fe4d2b1f-84b7-4f20-a441-06f61f59c221")
-		)
-		(pin "2"
-			(uuid "5b1ce977-8c06-45b1-a7e2-14c6ff2fe1a8")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "SW47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D")
 		(at 123.19 34.29 0)
 		(unit 1)
@@ -14822,86 +13850,6 @@
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
 					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 250.19 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6dca2cfb-d21c-4554-8cb7-f331e2848b21")
-		(property "Reference" "SW35"
-			(at 250.19 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 250.19 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 250.19 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 250.19 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8c0e6ce5-3e77-41fa-b016-542deb52b347")
-		)
-		(pin "2"
-			(uuid "548fabdf-8d52-45eb-a66e-d0edeafa3331")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "SW35")
 					(unit 1)
 				)
 			)
@@ -15789,86 +14737,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 250.19 31.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7bb3aa86-1d74-4b24-bb32-6320039f5b8a")
-		(property "Reference" "SW11"
-			(at 250.19 24.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 250.19 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 250.19 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 250.19 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b8baa9b8-558d-4ba0-ab06-2ca0a53a41fa")
-		)
-		(pin "2"
-			(uuid "c8311bf0-201c-472b-84c4-35b824ccc61d")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "SW11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 181.61 99.06 90)
 		(unit 1)
@@ -16104,108 +14972,6 @@
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
 					(reference "SW8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 250.19 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "81725734-12e8-467b-8557-65ace443b085")
-		(property "Reference" "D23"
-			(at 250.19 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D"
-			(at 250.19 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 250.19 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 250.19 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 250.19 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 250.19 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "62d8b8ae-0e75-41cf-831c-93983d00fee5")
-		)
-		(pin "1"
-			(uuid "4325507f-da3d-4159-aebb-35eba6568443")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -16849,188 +15615,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 262.89 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "90c1d76b-8f74-45b4-8785-e6f77178c12d")
-		(property "Reference" "SW36"
-			(at 262.89 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 262.89 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 262.89 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 262.89 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "781ebb7a-cd25-47e7-9fcc-297ba998058d")
-		)
-		(pin "2"
-			(uuid "ca07148f-d2f6-4014-99cd-7f58949902a5")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "SW36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 262.89 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "935e967b-6dd0-4fbf-af91-6717dd39bf69")
-		(property "Reference" "D24"
-			(at 262.89 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D"
-			(at 262.89 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 262.89 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 262.89 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 262.89 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 262.89 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9e6134c0-7f4e-4cda-b543-d3a6b6b90ac0")
-		)
-		(pin "1"
-			(uuid "83411a91-6983-4b65-9edb-856e6abb6546")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "D24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D")
 		(at 173.99 73.66 0)
 		(unit 1)
@@ -17365,86 +15949,6 @@
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
 					(reference "SW27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 262.89 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9c55b85f-73f5-409c-a8d3-132753e11048")
-		(property "Reference" "SW24"
-			(at 262.89 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 262.89 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 262.89 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 262.89 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c63cdd40-17a1-4ee4-9315-1d16032d9512")
-		)
-		(pin "2"
-			(uuid "113dd3f5-fa4e-40e7-ac2e-8291fee3c4d8")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "SW24")
 					(unit 1)
 				)
 			)
@@ -18984,108 +17488,6 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 250.19 34.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b65351e4-b91e-47f4-b03c-3148ac72aad8")
-		(property "Reference" "D11"
-			(at 250.19 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D"
-			(at 250.19 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 250.19 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 250.19 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 250.19 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 250.19 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b0e9941d-f519-43cb-9dd5-707974e8a356")
-		)
-		(pin "1"
-			(uuid "7019e0c0-b257-463b-b5af-a87dbf203f23")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
 		(at 148.59 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -19188,86 +17590,6 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 262.89 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b856a4e7-b7e3-45d6-9c1a-929f187f259c")
-		(property "Reference" "SW48"
-			(at 262.89 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 262.89 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 262.89 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 262.89 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "978fb733-2424-4088-86e1-3ff51854cd22")
-		)
-		(pin "2"
-			(uuid "f89af599-cd7d-4031-b6fa-866c2f5b2ddf")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "SW48")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
 		(at 123.19 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -19341,108 +17663,6 @@
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
 					(reference "SW37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 250.19 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bf28e5f9-27b3-4974-b3c2-a2a8c6e3df83")
-		(property "Reference" "D47"
-			(at 250.19 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D"
-			(at 250.19 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 250.19 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 250.19 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 250.19 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 250.19 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "27b02a55-747d-4a45-b687-70d607df3c93")
-		)
-		(pin "1"
-			(uuid "a0785566-6159-45a7-9c08-bca24755f660")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "D47")
 					(unit 1)
 				)
 			)
@@ -19523,108 +17743,6 @@
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
 					(reference "SW40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 262.89 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c27457e3-5e04-45b4-b371-d65e22f764be")
-		(property "Reference" "D36"
-			(at 262.89 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D"
-			(at 262.89 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 262.89 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 262.89 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 262.89 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 262.89 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b7416a08-f7c3-499c-8c07-c83957a44139")
-		)
-		(pin "1"
-			(uuid "f314bfb0-fa7a-4a73-bc94-5ab0f8c7402a")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "D36")
 					(unit 1)
 				)
 			)
@@ -19993,108 +18111,6 @@
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
 					(reference "D9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 262.89 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cee24f81-29d0-444e-88c6-25bb67b699ea")
-		(property "Reference" "D48"
-			(at 262.89 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D"
-			(at 262.89 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 262.89 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 262.89 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 262.89 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 262.89 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "89364b0c-c7af-4971-8cd0-e0b2e2a763bb")
-		)
-		(pin "1"
-			(uuid "5f52e3ab-896b-4b81-9f8c-051fe343b64d")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "D48")
 					(unit 1)
 				)
 			)
@@ -21054,86 +19070,6 @@
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
 					(reference "D46")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 250.19 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e8f7131d-02a0-4638-a035-1a3f9ab55555")
-		(property "Reference" "SW23"
-			(at 250.19 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 250.19 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 250.19 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 250.19 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4bf2f509-894b-4ed6-b3e3-99c71df8a70c")
-		)
-		(pin "2"
-			(uuid "3f3b35c8-dedb-44da-9409-9be7f85d3c23")
-		)
-		(instances
-			(project "key-bor"
-				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "SW23")
 					(unit 1)
 				)
 			)
