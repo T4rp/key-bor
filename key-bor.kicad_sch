@@ -8220,7 +8220,7 @@
 		)
 		(uuid "5f74e514-e9b4-4b79-8f0e-8ac5e518160a")
 	)
-	(label "ROW2"
+	(label "ROW1"
 		(at 110.49 52.07 0)
 		(effects
 			(font
@@ -8240,7 +8240,7 @@
 		)
 		(uuid "7c8dc8c7-3d61-4f11-b87d-31bbc962b862")
 	)
-	(label "ROW0"
+	(label "ROW3"
 		(at 110.49 26.67 0)
 		(effects
 			(font
@@ -8260,7 +8260,7 @@
 		)
 		(uuid "7f26c7b6-49e9-4c29-a5cd-34ca89beb5b4")
 	)
-	(label "USB_DM"
+	(label "USB_D-"
 		(at 88.9 133.35 0)
 		(effects
 			(font
@@ -8290,7 +8290,7 @@
 		)
 		(uuid "892cae72-5dac-4b9e-9fc1-eb4b97293576")
 	)
-	(label "USB_DP"
+	(label "USB_D+"
 		(at 267.97 120.65 0)
 		(effects
 			(font
@@ -8310,7 +8310,7 @@
 		)
 		(uuid "a266156a-607c-4f42-bf26-dc7b4e1e479f")
 	)
-	(label "USB_DP"
+	(label "USB_D+"
 		(at 88.9 135.89 0)
 		(effects
 			(font
@@ -8390,7 +8390,7 @@
 		)
 		(uuid "c9b7b3f6-4850-400d-9cda-80c605db8715")
 	)
-	(label "ROW1"
+	(label "ROW2"
 		(at 110.49 39.37 0)
 		(effects
 			(font
@@ -8420,7 +8420,7 @@
 		)
 		(uuid "d4e9f627-556d-4796-b90f-840158d1a6eb")
 	)
-	(label "ROW3"
+	(label "ROW0"
 		(at 110.49 64.77 0)
 		(effects
 			(font
@@ -8440,7 +8440,7 @@
 		)
 		(uuid "dac4d2be-d811-400e-873e-eb7347157c6c")
 	)
-	(label "USB_DM"
+	(label "USB_D-"
 		(at 267.97 115.57 0)
 		(effects
 			(font
