@@ -8060,7 +8060,7 @@
 		)
 		(uuid "0b4da2b8-bd8c-46e7-aa28-285a75126fb5")
 	)
-	(label "ROW0"
+	(label "COL0"
 		(at 44.45 163.83 180)
 		(effects
 			(font
@@ -8200,7 +8200,7 @@
 		)
 		(uuid "5b8297e7-0d68-4873-9064-fc7a69ca5682")
 	)
-	(label "COL1"
+	(label "ROW1"
 		(at 88.9 107.95 0)
 		(effects
 			(font
@@ -8340,7 +8340,7 @@
 		)
 		(uuid "accd2a65-ed8c-4567-b810-78da49d10abb")
 	)
-	(label "ROW1"
+	(label "COL1"
 		(at 44.45 166.37 180)
 		(effects
 			(font
@@ -8380,7 +8380,7 @@
 		)
 		(uuid "c32af4e8-5ebc-484f-aec1-e71d34a59cc2")
 	)
-	(label "COL0"
+	(label "ROW0"
 		(at 88.9 105.41 0)
 		(effects
 			(font
