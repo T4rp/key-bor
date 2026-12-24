@@ -28,12 +28,51 @@
 		(29 "B.CrtYd" user "B.Courtyard")
 		(35 "F.Fab" user)
 		(33 "B.Fab" user)
-		(39 "User.1" user)
+		(39 "User.1" back)
 		(41 "User.2" user)
 		(43 "User.3" user)
 		(45 "User.4" user)
 	)
 	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 1.51)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
@@ -50,6 +89,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -93,7 +133,7 @@
 		(at 122.380435 67.1)
 		(descr "Low-profile SMD Tactile Switch, https://www.e-switch.com/system/asset/product_line/data_sheet/165/TL3342.pdf")
 		(tags "SPST Tactile Switch")
-		(property "Reference" "SW1"
+		(property "Reference" "SW13"
 			(at 0 -3.75 0)
 			(layer "F.SilkS")
 			(uuid "baba8441-855d-46c6-9799-6938913da308")
@@ -141,7 +181,7 @@
 				)
 			)
 		)
-		(path "/ac54c45c-e526-4b99-aaa5-d9261978187a")
+		(path "/f52b2569-d317-4ef6-b22b-364498a32329")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -618,7 +658,7 @@
 			(at -3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW1")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "e0c88f02-e0a8-4ec4-92b1-bec1bb1ca227")
@@ -627,7 +667,7 @@
 			(at 3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW1")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "3c325479-f997-43ea-a303-5cf9b96748dc")
@@ -636,7 +676,7 @@
 			(at -3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D1-A)")
+			(net "Net-(D13-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "690508fe-8d88-4ac5-8e56-8a1d2f3afe26")
@@ -645,7 +685,7 @@
 			(at 3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D1-A)")
+			(net "Net-(D13-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "66f489d4-678c-408d-b264-ddd5b8950b0a")
@@ -1171,7 +1211,7 @@
 		(at 218.167392 88.1)
 		(descr "Low-profile SMD Tactile Switch, https://www.e-switch.com/system/asset/product_line/data_sheet/165/TL3342.pdf")
 		(tags "SPST Tactile Switch")
-		(property "Reference" "SW9"
+		(property "Reference" "SW45"
 			(at 0 -3.75 0)
 			(layer "F.SilkS")
 			(uuid "832004ef-0cb2-40c5-bd5d-df57e5a18088")
@@ -1219,7 +1259,7 @@
 				)
 			)
 		)
-		(path "/177cb242-f11a-4fc4-a85a-055a0d306b90")
+		(path "/7acd73ad-2a83-4384-aa82-53686b88bfb9")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -1696,7 +1736,7 @@
 			(at -3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW3")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "5740aa5e-9863-4e11-8290-23479db56676")
@@ -1705,7 +1745,7 @@
 			(at 3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW3")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "ff78d03d-4028-4159-869b-891f47c47ce4")
@@ -1714,7 +1754,7 @@
 			(at -3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D9-A)")
+			(net "Net-(D45-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "1635809e-eb2d-43e6-b3fa-9cdb37c67fbb")
@@ -1723,7 +1763,7 @@
 			(at 3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D9-A)")
+			(net "Net-(D45-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "1b38fa90-958e-41a2-bea8-32cdb1e8fa64")
@@ -1830,7 +1870,6 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/34a73563-b465-49f3-a6fc-b8850cf8c8b6")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -1982,10 +2021,10 @@
 		(at 194.197826 67.1)
 		(descr "Low-profile SMD Tactile Switch, https://www.e-switch.com/system/asset/product_line/data_sheet/165/TL3342.pdf")
 		(tags "SPST Tactile Switch")
-		(property "Reference" "SW7"
+		(property "Reference" "SW19"
 			(at 0 -3.75 0)
 			(layer "F.SilkS")
-			(uuid "55bff0ca-f8c6-45ad-b849-68bce2ef9288")
+			(uuid "91ba1902-5d97-4e86-8b61-e528e3cbb834")
 			(effects
 				(font
 					(size 1 1)
@@ -1996,7 +2035,7 @@
 		(property "Value" "SW_Push"
 			(at 0 3.75 0)
 			(layer "F.Fab")
-			(uuid "4f377e15-1a29-4c88-8166-57cd22a197ae")
+			(uuid "b229e2d3-1046-4ae9-9757-89520a3aa374")
 			(effects
 				(font
 					(size 1 1)
@@ -2009,7 +2048,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3f209d1c-5a0d-4405-ba33-270d81146b15")
+			(uuid "75cad7a5-73c7-43e1-887a-c600066a5975")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2022,7 +2061,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d48c9963-ab51-46e0-b1bd-54840852b8d5")
+			(uuid "6cfcc744-69a2-4a6e-9556-9e298d512519")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2030,7 +2069,7 @@
 				)
 			)
 		)
-		(path "/196a64d8-dca8-490f-96e0-a9f0fd43b7b1")
+		(path "/afadab8e-f465-4c12-bd6e-49adc732bc79")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -2507,7 +2546,7 @@
 			(at -3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW1")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "f4656d6f-963f-4cd6-97f9-19e8040a068a")
@@ -2516,7 +2555,7 @@
 			(at 3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW1")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "44d07213-87fc-4987-96bd-e2771ba53a97")
@@ -2525,7 +2564,7 @@
 			(at -3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D7-A)")
+			(net "Net-(D19-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "74a0b307-47cb-496b-8146-a86a6b6e7bcd")
@@ -2534,7 +2573,7 @@
 			(at 3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D7-A)")
+			(net "Net-(D19-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "e20a567c-25cd-4f38-9ffc-fe04ad7de201")
@@ -3590,7 +3629,7 @@
 		(at 212.182609 91 90)
 		(descr "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode handsolder")
-		(property "Reference" "D8"
+		(property "Reference" "D44"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "3d69e78e-192e-4a8e-bfd5-8e08bd2e824a")
@@ -3673,7 +3712,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/74210dce-f4d0-4fdb-bc66-10885f8ede11")
+		(path "/f57d8ec0-400b-4d0d-bbaa-1fd2e71c468f")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -3801,7 +3840,7 @@
 			(size 1.05 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D8-A)")
+			(net "Net-(D44-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "6c03f373-79d4-4296-bdf3-e41546433317")
@@ -3825,7 +3864,7 @@
 		(at 176.273913 91 90)
 		(descr "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode handsolder")
-		(property "Reference" "D5"
+		(property "Reference" "D41"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "57e1a153-2b6f-4a66-8f7a-ee982312d58d")
@@ -3908,7 +3947,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/d7438152-29e2-4d7d-8bfb-fd5a77fe7f30")
+		(path "/94345bfe-2f43-4f8f-afb0-94326e0f45aa")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -4036,7 +4075,7 @@
 			(size 1.05 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D5-A)")
+			(net "Net-(D41-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "5371fea7-3948-4921-bccd-588e3d002547")
@@ -4108,7 +4147,6 @@
 				)
 			)
 		)
-		(path "/38cfb9ff-975f-4ebb-b189-15330fc2f166")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -4636,7 +4674,7 @@
 		(at 224.152174 80.5 90)
 		(descr "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode handsolder")
-		(property "Reference" "D9"
+		(property "Reference" "D33"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "25352e23-81bc-4798-b973-24d4b49fdd73")
@@ -4719,7 +4757,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/ce4da63e-2fdf-4428-b25c-07962d062270")
+		(path "/4ebbf072-d7e0-455e-9b0e-c34b417b2acc")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -4847,7 +4885,7 @@
 			(size 1.05 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D9-A)")
+			(net "Net-(D33-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "df3fcdcf-5701-44df-bbe8-b34c78c09c21")
@@ -4871,7 +4909,7 @@
 		(at 134.380435 77.6)
 		(descr "Low-profile SMD Tactile Switch, https://www.e-switch.com/system/asset/product_line/data_sheet/165/TL3342.pdf")
 		(tags "SPST Tactile Switch")
-		(property "Reference" "SW2"
+		(property "Reference" "SW26"
 			(at 0 -3.75 0)
 			(layer "F.SilkS")
 			(uuid "02f78423-4bca-4d00-a73c-9e3a6533754a")
@@ -4919,7 +4957,7 @@
 				)
 			)
 		)
-		(path "/a528478a-7853-4083-ba4b-115b76b15096")
+		(path "/1bc914d4-f176-4d10-aa57-fe1fad5df823")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -5396,7 +5434,7 @@
 			(at -3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW2")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "f541e026-6419-424c-99e0-5955db739d11")
@@ -5405,7 +5443,7 @@
 			(at 3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW2")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "cc31face-80a6-4303-8cdb-641460ae7b78")
@@ -5414,7 +5452,7 @@
 			(at -3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D2-A)")
+			(net "Net-(D26-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "bae3aa06-d09b-4594-8fe9-fd2ef7c23158")
@@ -5423,7 +5461,7 @@
 			(at 3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D2-A)")
+			(net "Net-(D26-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "853f0d45-72c1-4d00-991a-de48740e1077")
@@ -6223,7 +6261,6 @@
 				)
 			)
 		)
-		(path "/90c1d76b-8f74-45b4-8785-e6f77178c12d")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -8004,7 +8041,6 @@
 				)
 			)
 		)
-		(path "/b856a4e7-b7e3-45d6-9c1a-929f187f259c")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -8767,7 +8803,6 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/b65351e4-b91e-47f4-b03c-3148ac72aad8")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -9002,7 +9037,6 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/81725734-12e8-467b-8557-65ace443b085")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -9389,7 +9423,6 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/cee24f81-29d0-444e-88c6-25bb67b699ea")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -9776,7 +9809,7 @@
 		(at 200.213044 80.5 90)
 		(descr "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode handsolder")
-		(property "Reference" "D7"
+		(property "Reference" "D31"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "1cd4fe13-b1b4-455c-9b1d-1d06b7cb8db2")
@@ -9859,7 +9892,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/598e4a3a-a013-4055-9be9-8c6c53cf1b5d")
+		(path "/7aaad8d5-cc70-48b7-8bd8-062de3dd8968")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -9987,7 +10020,7 @@
 			(size 1.05 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D7-A)")
+			(net "Net-(D31-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "37f440b3-8dde-419f-9712-3bce539be78d")
@@ -10822,7 +10855,7 @@
 		(at 128.365218 70.045 -90)
 		(descr "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode handsolder")
-		(property "Reference" "D1"
+		(property "Reference" "D13"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "f80610bb-dc76-4b87-987b-634cc0cf7397")
@@ -10905,7 +10938,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/69643cda-9a25-4281-ac1e-2c2c911399d1")
+		(path "/ec458bf0-157f-49ea-b1ea-e679660af7d3")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -11033,7 +11066,7 @@
 			(size 1.05 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D1-A)")
+			(net "Net-(D13-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "1aeb4e7e-768d-4167-b354-62deb8ec1b28")
@@ -11057,7 +11090,7 @@
 		(at 152.334783 80.5 90)
 		(descr "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode handsolder")
-		(property "Reference" "D3"
+		(property "Reference" "D27"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "8ad2aebc-d419-4542-bcfb-5256c0f7855e")
@@ -11140,7 +11173,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/137348ce-cc54-4351-8aff-4556a73cbece")
+		(path "/12d4fe70-70ac-46d6-b3fd-4d2050859fe2")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -11268,7 +11301,7 @@
 			(size 1.05 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D3-A)")
+			(net "Net-(D27-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "95bd720e-e78c-46f6-9b9d-a19eb4358eeb")
@@ -11916,7 +11949,6 @@
 				)
 			)
 		)
-		(path "/7bb3aa86-1d74-4b24-bb32-6320039f5b8a")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -13303,7 +13335,6 @@
 				)
 			)
 		)
-		(path "/9c55b85f-73f5-409c-a8d3-132753e11048")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -13831,7 +13862,7 @@
 		(at 158.319566 88.1)
 		(descr "Low-profile SMD Tactile Switch, https://www.e-switch.com/system/asset/product_line/data_sheet/165/TL3342.pdf")
 		(tags "SPST Tactile Switch")
-		(property "Reference" "SW4"
+		(property "Reference" "SW40"
 			(at 0 -3.75 0)
 			(layer "F.SilkS")
 			(uuid "aefa4101-75fe-4334-9923-1d95958fb2bc")
@@ -13879,7 +13910,7 @@
 				)
 			)
 		)
-		(path "/6e0d54f0-957c-442b-8a0c-c68cc1410686")
+		(path "/c10da85a-f526-4e24-80c2-58711dbd0e4e")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -14356,7 +14387,7 @@
 			(at -3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW3")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "e78d8745-8c87-4fde-b9f0-91e7339ff88f")
@@ -14365,7 +14396,7 @@
 			(at 3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW3")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "49270ecb-35b9-4aac-b069-eca4db2ec7ec")
@@ -14374,7 +14405,7 @@
 			(at -3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D4-A)")
+			(net "Net-(D40-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "c2be3684-3a76-44d0-8326-b98b02a8e98d")
@@ -14383,7 +14414,7 @@
 			(at 3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D4-A)")
+			(net "Net-(D40-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "36f8f918-5098-4e46-8ec2-53247274b004")
@@ -16135,7 +16166,7 @@
 		(at 188.243479 80.5 90)
 		(descr "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode handsolder")
-		(property "Reference" "D6"
+		(property "Reference" "D30"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "db136e64-3a5a-4684-b04f-a7c660aa6583")
@@ -16218,7 +16249,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/51553476-27d2-4dab-b182-c6c5f13da646")
+		(path "/f1d14a13-f531-4421-bd3b-0cbc89b04e66")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -16346,7 +16377,7 @@
 			(size 1.05 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D6-A)")
+			(net "Net-(D30-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "eb98e359-a38c-4d49-85be-5a74f6549e9a")
@@ -16605,7 +16636,7 @@
 		(at 206.167392 67.1)
 		(descr "Low-profile SMD Tactile Switch, https://www.e-switch.com/system/asset/product_line/data_sheet/165/TL3342.pdf")
 		(tags "SPST Tactile Switch")
-		(property "Reference" "SW8"
+		(property "Reference" "SW20"
 			(at 0 -3.75 0)
 			(layer "F.SilkS")
 			(uuid "5d8c32cd-5561-4c39-b479-fe190472c164")
@@ -16653,7 +16684,7 @@
 				)
 			)
 		)
-		(path "/815e57d9-9197-462b-be4e-dc2c5ede4786")
+		(path "/960b3658-c089-493e-9ba5-6536ee9315c7")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -17130,7 +17161,7 @@
 			(at -3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW1")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "cf4342ca-1b6d-4144-8dba-cb567c5c3545")
@@ -17139,7 +17170,7 @@
 			(at 3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW1")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "0ffbad07-e3f2-456d-8d52-214664d6b8f3")
@@ -17148,7 +17179,7 @@
 			(at -3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D8-A)")
+			(net "Net-(D20-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "d6ccba53-3de3-4c13-8c25-25d7833a966d")
@@ -17157,7 +17188,7 @@
 			(at 3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D8-A)")
+			(net "Net-(D20-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "5aa0580e-53b1-4a6b-9546-acf082221ec4")
@@ -21231,7 +21262,7 @@
 		(at 140.365218 80.5 90)
 		(descr "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode handsolder")
-		(property "Reference" "D2"
+		(property "Reference" "D26"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "1dd59027-3b98-4ca7-8687-d227ba1dc759")
@@ -21314,7 +21345,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/e356e8c8-2fe9-4bed-97b0-d2faa94681c1")
+		(path "/85c6a123-b4e8-49c8-8bff-79fefd3ef98c")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -21442,7 +21473,7 @@
 			(size 1.05 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D2-A)")
+			(net "Net-(D26-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "e3d8e054-95c0-4f67-b556-31a2bda39c01")
@@ -21466,7 +21497,7 @@
 		(at 164.304348 91 90)
 		(descr "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode handsolder")
-		(property "Reference" "D4"
+		(property "Reference" "D40"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "7d9aa73a-52ff-4e08-abb4-f80d0727f91f")
@@ -21549,7 +21580,7 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/0d92270b-a80f-4693-a783-253e4a13ab15")
+		(path "/da4df4d2-6168-4168-abd5-3a03dc44f9f6")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -21677,7 +21708,7 @@
 			(size 1.05 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-A)")
+			(net "Net-(D40-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "9e8c6fca-fab8-4b52-adab-da1da13a9da7")
@@ -23592,7 +23623,6 @@
 				)
 			)
 		)
-		(path "/6dca2cfb-d21c-4554-8cb7-f331e2848b21")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -25871,7 +25901,6 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/c27457e3-5e04-45b4-b371-d65e22f764be")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -26682,7 +26711,6 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/34a73563-b465-49f3-a6fc-b8850cf8c8b6")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -26834,7 +26862,7 @@
 		(at 146.319565 67.1)
 		(descr "Low-profile SMD Tactile Switch, https://www.e-switch.com/system/asset/product_line/data_sheet/165/TL3342.pdf")
 		(tags "SPST Tactile Switch")
-		(property "Reference" "SW3"
+		(property "Reference" "SW15"
 			(at 0 -3.75 0)
 			(layer "F.SilkS")
 			(uuid "47807100-cc1f-4534-9e34-bd76a8096ebf")
@@ -26882,7 +26910,7 @@
 				)
 			)
 		)
-		(path "/7009b28c-0ad9-44a8-ac22-2e06f8e91fae")
+		(path "/73017d97-fcaf-47b4-b148-f774b632532f")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -27359,7 +27387,7 @@
 			(at -3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW1")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "5e480844-1ec9-4cd9-9393-c2d00ab14262")
@@ -27368,7 +27396,7 @@
 			(at 3.15 -1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/key-bor/ROW0")
+			(net "/key-bor/ROW1")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "4b190e5e-7fa1-4f8e-a5fe-282f79d4e2d3")
@@ -27377,7 +27405,7 @@
 			(at -3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D3-A)")
+			(net "Net-(D15-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "d79fa6e6-0ae1-4836-bd2a-c7a84d6662a8")
@@ -27386,7 +27414,7 @@
 			(at 3.15 1.9)
 			(size 1.7 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D3-A)")
+			(net "Net-(D15-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "34882808-1fe0-4166-a41f-97e504907bfe")
@@ -28032,7 +28060,6 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/bf28e5f9-27b3-4974-b3c2-a2a8c6e3df83")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -29960,7 +29987,6 @@
 				)
 			)
 		)
-		(path "/e8f7131d-02a0-4638-a035-1a3f9ab55555")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -33386,7 +33412,6 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/b65351e4-b91e-47f4-b03c-3148ac72aad8")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -35736,7 +35761,6 @@
 				)
 			)
 		)
-		(path "/7bb3aa86-1d74-4b24-bb32-6320039f5b8a")
 		(sheetname "/key-bor/")
 		(sheetfile "key-bor.kicad_sch")
 		(units
@@ -39784,9 +39808,9 @@
 			(size 0.3 1.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/key-bor/COL11")
+			(net "unconnected-(U1-PB0-Pad18)")
 			(pinfunction "PB0_18")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "05fe552f-853b-424d-a33a-0ee98247083b")
 		)
 		(pad "19" smd roundrect
@@ -40064,9 +40088,9 @@
 			(size 0.3 1.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/key-bor/COL10")
+			(net "unconnected-(U1-PB9-Pad46)")
 			(pinfunction "PB9_46")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "29c3f4a9-e4f8-4200-b7ae-ab89bf4a7253")
 		)
 		(pad "47" smd roundrect
@@ -45898,6 +45922,22 @@
 		(uuid "3f153c4e-ee0e-4736-ade0-778f0608e413")
 	)
 	(segment
+		(start 87.75 70.5)
+		(end 90.75 73.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D49-A)")
+		(uuid "07c0d0c9-966d-4adb-ad30-5319914dce00")
+	)
+	(segment
+		(start 87 70.5)
+		(end 87.75 70.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D49-A)")
+		(uuid "09e3ff49-d986-4158-8316-9a698eda7bde")
+	)
+	(segment
 		(start 116.185 67)
 		(end 114.5 67)
 		(width 0.2)
@@ -46224,22 +46264,6 @@
 		(layer "F.Cu")
 		(net "+3V3")
 		(uuid "fccf5c78-357a-41c5-961f-1aa5aa1af974")
-	)
-	(segment
-		(start 87.75 70.5)
-		(end 90.75 73.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D49-A)")
-		(uuid "07c0d0c9-966d-4adb-ad30-5319914dce00")
-	)
-	(segment
-		(start 87 70.5)
-		(end 87.75 70.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D49-A)")
-		(uuid "09e3ff49-d986-4158-8316-9a698eda7bde")
 	)
 	(segment
 		(start 94.815 55.8)
