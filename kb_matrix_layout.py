@@ -1,6 +1,7 @@
 from kipy import KiCad
-from kipy.board_types import FootprintInstance, Net, Track
+from kipy.board_types import FootprintInstance, Net, Track, Via
 from kipy.geometry import Angle, Vector2
+from kipy.proto.board import VT_THROUGH
 from kipy.util import units
 
 ROWS = 4
@@ -30,7 +31,7 @@ commit = board.begin_commit()
 
 success = True
 
-new_tracks = []
+new_items = []
 
 row_track_length = (
     (BUTTON_HEIGHT + units.to_mm(GRID_PADDIND.x)) * COLUMNS
@@ -44,8 +45,17 @@ column_track_length = (
     - BUTTON_WIDTH / 2.0
 )
 
+
+def get_row_track_y(row):
+    return (BUTTON_WIDTH + units.to_mm(GRID_PADDIND.y)) * row
+
+
+def get_column_track_x(column):
+    return (BUTTON_HEIGHT + units.to_mm(GRID_PADDIND.x)) * column
+
+
 for i in range(ROWS):
-    track_y = (BUTTON_WIDTH + units.to_mm(GRID_PADDIND.y)) * i
+    track_y = get_row_track_y(i)
 
     switch_row_track = Track()
     switch_row_track.layer = board.get_layer_by_name("F.Cu")
@@ -54,23 +64,26 @@ for i in range(ROWS):
     switch_row_track.start = Vector2.from_xy_mm(0.0 - BUTTON_HEIGHT / 2.0, track_y)
     switch_row_track.end = Vector2.from_xy_mm(row_track_length, track_y)
 
-    new_tracks.append(switch_row_track)
+    new_items.append(switch_row_track)
 
 for i in range(COLUMNS):
-    track_x = (BUTTON_HEIGHT + units.to_mm(GRID_PADDIND.x)) * i
+    track_x = get_column_track_x(i)
 
     switch_row_track = Track()
     switch_row_track.layer = board.get_layer_by_name("B.Cu")
     switch_row_track.width = units.from_mm(0.3)
     switch_row_track.net = Net(name=f"/key-bor/COL{i}")
     switch_row_track.start = Vector2.from_xy_mm(track_x, 0.0 - BUTTON_WIDTH / 2.0)
-    switch_row_track.end = Vector2.from_xy_mm(track_x, column_track_length)
+    switch_row_track.end = Vector2.from_xy_mm(track_x, column_track_length + 1.0)
 
-    new_tracks.append(switch_row_track)
+    new_items.append(switch_row_track)
 
 for i in range(ROWS * COLUMNS):
     row = i // COLUMNS
     column = i % COLUMNS
+
+    track_x = get_column_track_x(column)
+    track_y = get_row_track_y(row)
 
     switch_position = Vector2.from_xy_mm(
         (BUTTON_HEIGHT + units.to_mm(GRID_PADDIND.x)) * column,
@@ -91,14 +104,58 @@ for i in range(ROWS * COLUMNS):
         success = False
         break
 
+    switch_row_pad = switch.definition.pads[1]
+
+    switch_diode_pad = switch.definition.pads[2]
+    diode_switch_pad = diode.definition.pads[1]
+
+    diode_column_pad = diode.definition.pads[0]
+
     switch.position = switch_position
     switch.orientation = Angle.from_degrees(90.0)
     diode.position = diode_position
     diode.orientation = Angle.from_degrees(90.0)
 
+    switch_diode_track = Track()
+    switch_diode_track.layer = board.get_layer_by_name("F.Cu")
+    switch_diode_track.width = units.from_mm(0.3)
+    switch_diode_track.net = switch_diode_pad.net
+    switch_diode_track.start = switch_diode_pad.position
+    switch_diode_track.end = diode_switch_pad.position
+
+    switch_row_track = Track()
+    switch_row_track.layer = board.get_layer_by_name("F.Cu")
+    switch_row_track.width = units.from_mm(0.3)
+    switch_row_track.net = switch_diode_pad.net
+    switch_row_track.start = switch_row_pad.position
+    switch_row_track.end = Vector2.from_xy_mm(
+        units.to_mm(switch_row_pad.position.x), track_y
+    )
+
+    diode_column_via = Via()
+    diode_column_via.type = VT_THROUGH
+    diode_column_via.net = diode_column_pad.net
+    diode_column_via.diameter = units.from_mm(0.8)
+    diode_column_via.drill_diameter = units.from_mm(0.3)
+    diode_column_via.position = Vector2.from_xy_mm(
+        track_x, units.to_mm(diode_column_pad.position.y)
+    )
+
+    diode_column_track = Track()
+    diode_column_track.layer = board.get_layer_by_name("F.Cu")
+    diode_column_track.width = units.from_mm(0.3)
+    diode_column_track.net = diode_column_pad.net
+    diode_column_track.start = diode_column_pad.position
+    diode_column_track.end = diode_column_via.position
+
+    new_items.append(switch_diode_track)
+    new_items.append(switch_row_track)
+    new_items.append(diode_column_via)
+    new_items.append(diode_column_track)
+
 if success and not DRY_RUN:
     board.update_items(footprints)
-    board.create_items(new_tracks)
+    board.create_items(new_items)
     board.push_commit(commit, "position switches")
 else:
     board.drop_commit(commit)
