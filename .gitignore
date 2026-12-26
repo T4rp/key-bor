@@ -5,3 +5,7 @@ _autosave-*
 fp-info-cache
 ~*.lck
 *.kicad_prl
+
+.venv/
+gerber/
+gerber.zip
