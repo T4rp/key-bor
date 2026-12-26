@@ -47,7 +47,8 @@ column_track_length = (
 
 
 def get_row_track_y(row):
-    return (BUTTON_WIDTH + units.to_mm(GRID_PADDIND.y)) * row
+    sandwich_offset = 1.5 if row == 3 or row == 1 else -1.5
+    return (BUTTON_WIDTH + units.to_mm(GRID_PADDIND.y)) * row + sandwich_offset
 
 
 def get_column_track_x(column):
