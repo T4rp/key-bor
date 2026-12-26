@@ -8074,16 +8074,6 @@
 		)
 		(uuid "0b4da2b8-bd8c-46e7-aa28-285a75126fb5")
 	)
-	(label "COL0"
-		(at 44.45 163.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "12ddaae7-0975-4bbd-9fd9-b435ecf161a6")
-	)
 	(label "LED0"
 		(at 45.72 135.89 180)
 		(effects
@@ -8104,6 +8094,36 @@
 		)
 		(uuid "1e4cbfc5-3508-4682-9144-3229762676eb")
 	)
+	(label "COL1"
+		(at 88.9 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b241cd5-ac63-45df-a115-dea7a4634985")
+	)
+	(label "COL2"
+		(at 88.9 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2d72c83d-e376-4eca-b860-24e9079de8e7")
+	)
+	(label "COL3"
+		(at 88.9 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f030b12-0e13-42a4-b410-57255e0ff941")
+	)
 	(label "COL4"
 		(at 167.64 20.32 0)
 		(effects
@@ -8114,6 +8134,16 @@
 		)
 		(uuid "2f1a156b-c60f-4e35-9ad7-3ae63208619f")
 	)
+	(label "COL8"
+		(at 44.45 163.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "31903366-d8af-4f0b-a48e-a835504b0195")
+	)
 	(label "COL1"
 		(at 129.54 20.32 0)
 		(effects
@@ -8123,6 +8153,16 @@
 			(justify left bottom)
 		)
 		(uuid "330e2080-92e5-409b-b5bc-025b9eefb6c9")
+	)
+	(label "COL7"
+		(at 44.45 161.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3cd05ebe-530a-4c0b-806b-29495f52f411")
 	)
 	(label "I2C.SDA"
 		(at 45.72 151.13 180)
@@ -8164,16 +8204,6 @@
 		)
 		(uuid "4811868c-d18a-4a21-8c47-3b51cd9bdeee")
 	)
-	(label "COL3"
-		(at 88.9 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "48d43207-3b79-48f2-9c60-5a8b4343d2a2")
-	)
 	(label "SWCLK"
 		(at 88.9 140.97 0)
 		(effects
@@ -8193,16 +8223,6 @@
 			(justify left bottom)
 		)
 		(uuid "5472503c-5b86-46cb-8059-0ca949a3a0d4")
-	)
-	(label "COL8"
-		(at 44.45 161.29 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "55bcac9e-57ed-45d3-895a-fc617191db1f")
 	)
 	(label "LED0"
 		(at 149.86 97.79 0)
@@ -8294,16 +8314,6 @@
 		)
 		(uuid "7db101fc-a763-4cc4-a95c-3a84a8bedd8e")
 	)
-	(label "COL2"
-		(at 88.9 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7f26c7b6-49e9-4c29-a5cd-34ca89beb5b4")
-	)
 	(label "USB_D-"
 		(at 88.9 133.35 0)
 		(effects
@@ -8314,15 +8324,15 @@
 		)
 		(uuid "85defcd7-e231-4634-8c75-f707b082a7d6")
 	)
-	(label "COL9"
-		(at 44.45 158.75 180)
+	(label "COL4"
+		(at 88.9 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "88f2e42b-785d-4923-bac8-703b8f68b61a")
+		(uuid "87dd16bc-9262-4df9-afaa-9701b4797e63")
 	)
 	(label "SWDIO"
 		(at 88.9 138.43 0)
@@ -8344,6 +8354,26 @@
 		)
 		(uuid "8c63288e-b2d8-410f-875e-032cda466593")
 	)
+	(label "COL5"
+		(at 88.9 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f273ff4-7c01-4c3b-80b8-644cdb5c2924")
+	)
+	(label "COL0"
+		(at 88.9 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a182f1fb-451b-4237-a1b4-f2133724ec8f")
+	)
 	(label "COL7"
 		(at 205.74 20.32 0)
 		(effects
@@ -8363,6 +8393,16 @@
 			(justify left bottom)
 		)
 		(uuid "a53118e5-4c58-4289-a15e-3f662949eed4")
+	)
+	(label "COL6"
+		(at 44.45 158.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a7f1ba64-ba3b-42a4-a83f-e1f9eb79a55e")
 	)
 	(label "ROW2"
 		(at 44.45 168.91 180)
@@ -8384,16 +8424,6 @@
 		)
 		(uuid "accd2a65-ed8c-4567-b810-78da49d10abb")
 	)
-	(label "COL1"
-		(at 44.45 166.37 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b39451dd-2cd2-4622-8de3-e686c22e3f5a")
-	)
 	(label "I2C.SDA"
 		(at 195.58 127 180)
 		(effects
@@ -8403,26 +8433,6 @@
 			(justify right bottom)
 		)
 		(uuid "bab041ea-c9c3-4107-84c0-dd7b46ec274f")
-	)
-	(label "COL6"
-		(at 88.9 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c1c8bbeb-a7dc-43f5-bbde-32eecc326cad")
-	)
-	(label "COL5"
-		(at 88.9 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c32af4e8-5ebc-484f-aec1-e71d34a59cc2")
 	)
 	(label "ROW0"
 		(at 88.9 105.41 0)
@@ -8443,16 +8453,6 @@
 			(justify left bottom)
 		)
 		(uuid "c9ef4794-fd39-46b0-8510-11c479891449")
-	)
-	(label "COL4"
-		(at 88.9 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d3f985da-5f39-4c49-aebf-6b2cef9e505e")
 	)
 	(label "COL8"
 		(at 218.44 20.32 0)
@@ -8494,16 +8494,6 @@
 		)
 		(uuid "defb6a8a-1798-44f5-a56d-8dfac265331f")
 	)
-	(label "COL7"
-		(at 88.9 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ea17f196-191e-4aa8-88b0-70ab32677ac7")
-	)
 	(label "I2C.SCL"
 		(at 195.58 129.54 180)
 		(effects
@@ -8513,6 +8503,16 @@
 			(justify right bottom)
 		)
 		(uuid "fa1f65c2-0117-48ae-aebe-237f5f14b260")
+	)
+	(label "COL9"
+		(at 44.45 166.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fbb5064e-f41d-4b8f-8749-3b325ceef960")
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
