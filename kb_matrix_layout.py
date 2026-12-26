@@ -73,7 +73,7 @@ for i in range(COLUMNS):
     switch_row_track.layer = board.get_layer_by_name("B.Cu")
     switch_row_track.width = units.from_mm(0.3)
     switch_row_track.net = Net(name=f"/key-bor/COL{i}")
-    switch_row_track.start = Vector2.from_xy_mm(track_x, 0.0 - BUTTON_WIDTH / 2.0)
+    switch_row_track.start = Vector2.from_xy_mm(track_x, 0.0 - BUTTON_WIDTH / 2.0 + 2.0)
     switch_row_track.end = Vector2.from_xy_mm(track_x, column_track_length + 1.0)
 
     new_items.append(switch_row_track)
@@ -165,8 +165,8 @@ matrix pin order:
     ROW3
     ROW2
     COL1
-    COL0
     COL8
+    COL0
     COL9
     COL7
     COL6
