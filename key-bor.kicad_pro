@@ -74,6 +74,11 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.2032,
+          "via_gap": 0.2032,
+          "width": 0.240284
         }
       ],
       "drc_exclusions": [],
@@ -825,7 +830,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "/home/user/test/",
+      "plot": "gerber/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
