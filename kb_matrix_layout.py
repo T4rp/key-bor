@@ -57,26 +57,28 @@ def get_column_track_x(column):
 for i in range(ROWS):
     track_y = get_row_track_y(i)
 
-    switch_row_track = Track()
-    switch_row_track.layer = board.get_layer_by_name("F.Cu")
-    switch_row_track.width = units.from_mm(0.3)
-    switch_row_track.net = Net(name=f"/key-bor/ROW{3 - i}")
-    switch_row_track.start = Vector2.from_xy_mm(0.0 - BUTTON_HEIGHT / 2.0, track_y)
-    switch_row_track.end = Vector2.from_xy_mm(row_track_length, track_y)
+    switch_row_track_top = Track()
+    switch_row_track_top.layer = board.get_layer_by_name("F.Cu")
+    switch_row_track_top.width = units.from_mm(0.3)
+    switch_row_track_top.net = Net(name=f"/key-bor/ROW{3 - i}")
+    switch_row_track_top.start = Vector2.from_xy_mm(0.0 - BUTTON_HEIGHT / 2.0, track_y)
+    switch_row_track_top.end = Vector2.from_xy_mm(row_track_length, track_y)
 
-    new_items.append(switch_row_track)
+    new_items.append(switch_row_track_top)
 
 for i in range(COLUMNS):
     track_x = get_column_track_x(i)
 
-    switch_row_track = Track()
-    switch_row_track.layer = board.get_layer_by_name("B.Cu")
-    switch_row_track.width = units.from_mm(0.3)
-    switch_row_track.net = Net(name=f"/key-bor/COL{i}")
-    switch_row_track.start = Vector2.from_xy_mm(track_x, 0.0 - BUTTON_WIDTH / 2.0 + 2.0)
-    switch_row_track.end = Vector2.from_xy_mm(track_x, column_track_length + 1.0)
+    switch_row_track_top = Track()
+    switch_row_track_top.layer = board.get_layer_by_name("B.Cu")
+    switch_row_track_top.width = units.from_mm(0.3)
+    switch_row_track_top.net = Net(name=f"/key-bor/COL{i}")
+    switch_row_track_top.start = Vector2.from_xy_mm(
+        track_x, 0.0 - BUTTON_WIDTH / 2.0 + 2.0
+    )
+    switch_row_track_top.end = Vector2.from_xy_mm(track_x, column_track_length + 1.0)
 
-    new_items.append(switch_row_track)
+    new_items.append(switch_row_track_top)
 
 for i in range(ROWS * COLUMNS):
     row = i // COLUMNS
@@ -104,7 +106,8 @@ for i in range(ROWS * COLUMNS):
         success = False
         break
 
-    switch_row_pad = switch.definition.pads[1]
+    switch_row_pad_bottom = switch.definition.pads[0]
+    switch_row_pad_top = switch.definition.pads[1]
 
     switch_diode_pad = switch.definition.pads[2]
     diode_switch_pad = diode.definition.pads[1]
@@ -123,13 +126,22 @@ for i in range(ROWS * COLUMNS):
     switch_diode_track.start = switch_diode_pad.position
     switch_diode_track.end = diode_switch_pad.position
 
-    switch_row_track = Track()
-    switch_row_track.layer = board.get_layer_by_name("F.Cu")
-    switch_row_track.width = units.from_mm(0.3)
-    switch_row_track.net = switch_diode_pad.net
-    switch_row_track.start = switch_row_pad.position
-    switch_row_track.end = Vector2.from_xy_mm(
-        units.to_mm(switch_row_pad.position.x), track_y
+    switch_row_track_bottom = Track()
+    switch_row_track_bottom.layer = board.get_layer_by_name("F.Cu")
+    switch_row_track_bottom.width = units.from_mm(0.3)
+    switch_row_track_bottom.net = switch_diode_pad.net
+    switch_row_track_bottom.start = switch_row_pad_bottom.position
+    switch_row_track_bottom.end = Vector2.from_xy_mm(
+        units.to_mm(switch_row_pad_bottom.position.x), track_y
+    )
+
+    switch_row_track_top = Track()
+    switch_row_track_top.layer = board.get_layer_by_name("F.Cu")
+    switch_row_track_top.width = units.from_mm(0.3)
+    switch_row_track_top.net = switch_diode_pad.net
+    switch_row_track_top.start = switch_row_pad_top.position
+    switch_row_track_top.end = Vector2.from_xy_mm(
+        units.to_mm(switch_row_pad_top.position.x), track_y
     )
 
     diode_column_via = Via()
@@ -149,7 +161,8 @@ for i in range(ROWS * COLUMNS):
     diode_column_track.end = diode_column_via.position
 
     new_items.append(switch_diode_track)
-    new_items.append(switch_row_track)
+    new_items.append(switch_row_track_top)
+    new_items.append(switch_row_track_bottom)
     new_items.append(diode_column_via)
     new_items.append(diode_column_track)
 
