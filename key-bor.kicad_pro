@@ -965,11 +965,6 @@
         "filename": "key-bor.kicad_sch",
         "name": "key-bor",
         "uuid": "e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-      },
-      {
-        "filename": "mcu.kicad_sch",
-        "name": "mcu",
-        "uuid": "6eb539e3-f5cd-4e28-b477-46cb09b0dd13"
       }
     ],
     "used_designators": "#FLG1-5,#PWR1-25,C1-12,D1-53,J1-3,P1,R1-9,S1,SW1-50,U1-3",
@@ -979,10 +974,6 @@
     [
       "e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5",
       "key-bor"
-    ],
-    [
-      "6eb539e3-f5cd-4e28-b477-46cb09b0dd13",
-      "mcu"
     ]
   ],
   "text_variables": {},
