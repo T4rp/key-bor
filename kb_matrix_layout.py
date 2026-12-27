@@ -1,4 +1,5 @@
 from kipy import KiCad
+from kipy import util
 from kipy.board_types import FootprintInstance, Net, Track, Via
 from kipy.geometry import Angle, Vector2
 from kipy.proto.board import VT_THROUGH
@@ -13,6 +14,13 @@ GRID_PADDIND = Vector2.from_xy_mm(2.0, 1.5)
 
 DIODE_OFFSET = Vector2.from_xy_mm(4.0, 4.0)
 DRY_RUN = False
+
+COLUMN_BREAKOUT_ORDER = [
+    [9, 8],
+    [5, 6, 7],
+    [4, 3, 2],
+    [0, 1],
+]
 
 kicad = KiCad()
 
@@ -167,6 +175,41 @@ for i in range(ROWS * COLUMNS):
     new_items.append(switch_row_track)
     new_items.append(diode_column_via)
     new_items.append(diode_column_track)
+
+for i, row in enumerate(COLUMN_BREAKOUT_ORDER):
+    track_y = get_row_track_y(i)
+
+    offset_sign = 0.0
+
+    if i == 0 or i == 2:
+        offset_sign = 1.0
+    else:
+        offset_sign = -1.0
+
+    for j, column in enumerate(row):
+        track_x = get_column_track_x(column)
+
+        breakout_via = Via()
+        breakout_via.type = VT_THROUGH
+        breakout_via.net = Net(name=f"/COL{column}")
+        breakout_via.diameter = units.from_mm(0.8)
+        breakout_via.drill_diameter = units.from_mm(0.3)
+        breakout_via.position = Vector2.from_xy_mm(
+            track_x, track_y + (0.2 + 1.0 * (j + 1)) * offset_sign
+        )
+
+        breakout_track = Track()
+        breakout_track.layer = board.get_layer_by_name("F.Cu")
+        breakout_track.width = units.from_mm(0.3)
+        breakout_track.net = Net(name=f"/COL{column}")
+        breakout_track.start = breakout_via.position
+        breakout_track.end = Vector2.from_xy_mm(
+            0 - BUTTON_HEIGHT / 2.0 - 2.0, units.to_mm(breakout_via.position.y)
+        )
+
+        new_items.append(breakout_via)
+        new_items.append(breakout_track)
+
 
 if success and not DRY_RUN:
     board.update_items(footprints)
