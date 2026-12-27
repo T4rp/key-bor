@@ -61,7 +61,7 @@ for i in range(ROWS):
     switch_row_track = Track()
     switch_row_track.layer = board.get_layer_by_name("F.Cu")
     switch_row_track.width = units.from_mm(0.3)
-    switch_row_track.net = Net(name=f"/key-bor/ROW{3 - i}")
+    switch_row_track.net = Net(name=f"/ROW{3 - i}")
     switch_row_track.start = Vector2.from_xy_mm(0.0 - BUTTON_HEIGHT / 2.0, track_y)
     switch_row_track.end = Vector2.from_xy_mm(row_track_length, track_y)
 
@@ -73,7 +73,7 @@ for i in range(COLUMNS):
     switch_row_track = Track()
     switch_row_track.layer = board.get_layer_by_name("B.Cu")
     switch_row_track.width = units.from_mm(0.3)
-    switch_row_track.net = Net(name=f"/key-bor/COL{i}")
+    switch_row_track.net = Net(name=f"/COL{i}")
     switch_row_track.start = Vector2.from_xy_mm(track_x, 0.0 - BUTTON_WIDTH / 2.0 + 2.0)
     switch_row_track.end = Vector2.from_xy_mm(track_x, column_track_length + 1.0)
 
