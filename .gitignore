@@ -8,4 +8,5 @@ fp-info-cache
 
 .venv/
 gerber/
+production/
 gerber.zip

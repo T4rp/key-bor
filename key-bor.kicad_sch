@@ -9184,7 +9184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0df0bec7-5c25-4c16-93e4-d2b8761c47ea")
-		(property "Reference" "SW50"
+		(property "Reference" "BOOT1"
 			(at 35.56 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9248,7 +9248,7 @@
 		(instances
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "SW50")
+					(reference "BOOT1")
 					(unit 1)
 				)
 			)
@@ -9266,7 +9266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e1286a2-8082-4b17-88bf-f4be73c770f2")
-		(property "Reference" "SW49"
+		(property "Reference" "RST1"
 			(at 48.26 96.5199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9330,7 +9330,7 @@
 		(instances
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "SW49")
+					(reference "RST1")
 					(unit 1)
 				)
 			)
@@ -14512,7 +14512,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6af7bdaf-25bc-4b3d-8c83-2ceee69bbf61")
-		(property "Reference" "J1"
+		(property "Reference" "SWD1"
 			(at 158.75 172.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14582,7 +14582,7 @@
 		(instances
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "J1")
+					(reference "SWD1")
 					(unit 1)
 				)
 			)
@@ -15201,7 +15201,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "740723a6-17b6-4450-9eb5-72730d1263f0")
-		(property "Reference" "J2"
+		(property "Reference" "USBC1"
 			(at 243.84 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15302,7 +15302,7 @@
 		(instances
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "J2")
+					(reference "USBC1")
 					(unit 1)
 				)
 			)
@@ -18928,7 +18928,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5009787-a7cb-4750-a5a6-540eb6fcf31f")
-		(property "Reference" "U1"
+		(property "Reference" "MCU1"
 			(at 71.9933 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19131,7 +19131,7 @@
 		(instances
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "U1")
+					(reference "MCU1")
 					(unit 1)
 				)
 			)
@@ -19874,7 +19874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f1573367-71bf-4de6-afd4-75cb7bebcff2")
-		(property "Reference" "J3"
+		(property "Reference" "I2C1"
 			(at 207.01 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19944,7 +19944,7 @@
 		(instances
 			(project "key-bor"
 				(path "/e2f3a078-7b6f-4df5-aa2b-e65fb13cfcf5"
-					(reference "J3")
+					(reference "I2C1")
 					(unit 1)
 				)
 			)
