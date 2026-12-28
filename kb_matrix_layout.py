@@ -12,7 +12,7 @@ COLUMNS = 10
 
 BUTTON_WIDTH = 7.6
 BUTTON_HEIGHT = 5.8
-GRID_PADDIND = Vector2.from_xy_mm(2.2, 1.5)
+GRID_PADDIND = Vector2.from_xy_mm(2.2, 2.0)
 
 DIODE_OFFSET = Vector2.from_xy_mm(4.0, 4.0)
 DRY_RUN = False
