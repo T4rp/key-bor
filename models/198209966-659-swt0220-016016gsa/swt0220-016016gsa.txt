@@ -1,0 +1,18 @@
+﻿"Symbol";"Value";"Unit";
+"REFERENCE";"SWT0220-016016GSA";"";
+"TraceParts.PartVersion";"1.0.0";"";
+"SUPPLIER";"GCT";"";
+"att_3943f057c508bc0900577546e";"12";"";
+"att_25316e0b771e9c88dc2393865";"100000";"";
+"TraceParts.PartNumber";"90-30042025-065638";"";
+"TraceParts.PartLanguage";"en";"";
+"DESIGN";"Tactile Switch, 5.2 x 5.2mm, Top Actuated, Gull Wing, SPST-NO";"";
+"TraceParts.InstanceId";"90-30042025-0656388KXRLF7DZ8V99ZAFDPC0V2RHJ";"";
+"att_7d83d70891223f87925322407";"50";"";
+"att_6c7810126d7c9fa0b4611c73f";"SPST-NO";"";
+"TraceParts.PartTitle";"SWT0220";"";
+"att_9c5af2fce60fd7a48a2f921e8";"5.2 x 5.20mm";"";
+"att_c40d727922abf16341d4530e4";"Surface Mount";"";
+"att_bf6731a3203092f6b36d8b1c8";"160gf";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"att_baa016aa6fa0c27eb67c00e1a";"1.6";"";

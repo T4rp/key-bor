@@ -1,6 +1,8 @@
+from typing import Sequence
+
 from kipy import KiCad
 from kipy import util
-from kipy.board_types import FootprintInstance, Net, Track, Via
+from kipy.board_types import FootprintInstance, Net, Pad, Track, Via
 from kipy.geometry import Angle, Vector2
 from kipy.proto.board import VT_THROUGH
 from kipy.util import units
@@ -8,9 +10,9 @@ from kipy.util import units
 ROWS = 4
 COLUMNS = 10
 
-BUTTON_WIDTH = 8.5
-BUTTON_HEIGHT = 6.0
-GRID_PADDIND = Vector2.from_xy_mm(2.0, 1.5)
+BUTTON_WIDTH = 7.6
+BUTTON_HEIGHT = 5.8
+GRID_PADDIND = Vector2.from_xy_mm(2.2, 1.5)
 
 DIODE_OFFSET = Vector2.from_xy_mm(4.0, 4.0)
 DRY_RUN = False
@@ -52,6 +54,12 @@ column_track_length = (
     - units.to_mm(GRID_PADDIND.y)
     - BUTTON_WIDTH / 2.0
 )
+
+
+def get_nth_pad(pads: Sequence[Pad], nth):
+    pad = next((pad for pad in pads if pad.number == str(nth)), None)
+    assert pad, f"Couldnt get pad {nth}"
+    return pad
 
 
 def get_row_track_y(row):
@@ -113,13 +121,13 @@ for i in range(ROWS * COLUMNS):
         success = False
         break
 
-    switch_row_pad_bottom = switch.definition.pads[0]
-    switch_row_pad_top = switch.definition.pads[1]
-    switch_diode_pad_bottom = switch.definition.pads[2]
-    switch_diode_pad_top = switch.definition.pads[3]
+    switch_row_pad_bottom = get_nth_pad(switch.definition.pads, 1)
+    switch_row_pad_top = get_nth_pad(switch.definition.pads, 2)
+    switch_diode_pad_bottom = get_nth_pad(switch.definition.pads, 3)
+    switch_diode_pad_top = get_nth_pad(switch.definition.pads, 4)
 
-    diode_column_pad = diode.definition.pads[0]
-    diode_switch_pad = diode.definition.pads[1]
+    diode_column_pad = get_nth_pad(diode.definition.pads, 1)
+    diode_switch_pad = get_nth_pad(diode.definition.pads, 2)
 
     switch_row_pad_to_use = None
     switch_row_pad_to_reject = None
@@ -131,8 +139,11 @@ for i in range(ROWS * COLUMNS):
         switch_row_pad_to_use = switch_row_pad_bottom
         switch_row_pad_to_reject = switch_row_pad_top
 
+    switch_row_pad_to_use.net = Net(name=f"/ROW{3 - row}")
     switch_row_pad_to_reject.net = Net(name="")
+
     switch_diode_pad_top.net = Net(name="")
+    switch_diode_pad_bottom.net = Net(name=f"Net-(D{i + 1}-A)")
 
     switch.position = switch_position
     switch.orientation = Angle.from_degrees(90.0)

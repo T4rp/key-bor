@@ -2935,6 +2935,169 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SW_Push_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW1"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_1_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -8578,7 +8741,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 237.49 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8658,7 +8821,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 161.29 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8738,7 +8901,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 186.69 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8920,7 +9083,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 237.49 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9715,7 +9878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 224.79 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9795,7 +9958,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 199.39 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10055,7 +10218,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 135.89 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10293,7 +10456,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 173.99 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10475,7 +10638,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 148.59 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10555,7 +10718,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 148.59 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10635,7 +10798,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 212.09 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10715,7 +10878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 199.39 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10795,7 +10958,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 186.69 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11180,7 +11343,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 173.99 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11260,7 +11423,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 237.49 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12016,7 +12179,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 237.49 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -12742,7 +12905,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 224.79 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13026,7 +13189,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 135.89 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -13348,7 +13511,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 186.69 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -14110,7 +14273,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 173.99 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -14190,7 +14353,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 161.29 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -14903,7 +15066,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 161.29 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -14983,7 +15146,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 148.59 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -15442,7 +15605,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 186.69 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -15785,7 +15948,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 212.09 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -16220,7 +16383,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 123.19 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -16738,7 +16901,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 135.89 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -17002,7 +17165,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 224.79 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -17183,7 +17346,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 135.89 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -17345,7 +17508,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 148.59 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -17589,6 +17752,7 @@
 		)
 	)
 	(symbol
+		(lib_name "SW_Push_1")
 		(lib_id "Switch:SW_Push")
 		(at 123.19 31.75 0)
 		(unit 1)
@@ -17620,7 +17784,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 123.19 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -17884,7 +18048,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 199.39 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -18065,7 +18229,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 212.09 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -18247,7 +18411,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 161.29 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -18511,7 +18675,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 123.19 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -18673,7 +18837,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 199.39 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -19451,7 +19615,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 173.99 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -19531,7 +19695,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 224.79 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -19982,7 +20146,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 212.09 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -20164,7 +20328,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "footprints:SW_SWT0220-016016GSA_REVA"
 			(at 123.19 39.37 0)
 			(hide yes)
 			(show_name no)

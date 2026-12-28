@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "SWT0220-016016GSA_REVA") (type "KiCad") (uri "${KIPRJMOD}/footprints/SWT0220-016016GSA_REVA.pretty") (options "") (descr ""))
+	(lib (name "footprints") (type "KiCad") (uri "${KIPRJMOD}/footprints.pretty") (options "") (descr ""))
+	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/footprints/Library.pretty") (options "") (descr ""))
+	(lib (name "footprints") (type "KiCad") (uri "${KIPRJMOD}/footprints.pretty") (options "") (descr ""))
+)
